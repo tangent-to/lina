@@ -1,12 +1,14 @@
 {
   "name": "@tangent/lina",
-  "version": "0.1.4",
+  "version": "0.1.5",
   "exports": "./src/index.js",
   "publish": {
     "include": [
       "src/**/*.js",
       "README.md",
-      "LICENSE"
+      "LICENSE",
+      "llms.txt",
+      "llms-full.txt"
     ],
     "exclude": [
       "**/*.test.js"

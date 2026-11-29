@@ -48,3 +48,6 @@ export default {
   norm,
   trace,
 };
+
+export { help } from './help.js';
+export { version } from './version.js';

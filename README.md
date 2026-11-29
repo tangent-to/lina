@@ -1,9 +1,8 @@
 # tangent/lina
 
-Linear algebra for JavaScript (ESM). Browser-first, zero dependencies,
-runs in Node.js and Deno. The **lin**ear **a**lgebra leaf of the
-[tangent suite](https://github.com/tangent-to) — MIT-licensed
-infrastructure consumed by tangent/ds, tangent/grad and tangent/sem.
+Linear algebra for JavaScript in browsers, Node.js and Deno. This
+dependency-free package provides the matrix solvers used by Tangent's
+statistics, autodiff and differential-equation packages.
 
 Matrices are plain nested row-major arrays (`number[][]`) at the API
 boundary; computation runs on flat `Float64Array` storage internally.
@@ -28,6 +27,10 @@ boundary; computation runs on flat `Float64Array` storage internally.
 npm install @tangent.to/lina     # npm
 deno add jsr:@tangent/lina       # Deno / JSR
 ```
+
+The npm package includes TypeScript declarations, `llms.txt` and
+`llms-full.txt`. In a notebook, `await help('solve')` shows the argument
+and return types.
 
 ## Usage
 
